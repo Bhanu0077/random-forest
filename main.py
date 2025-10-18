@@ -8,7 +8,7 @@ from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
 
 # 1️⃣ Load Dataset
-df = pd.read_csv("C:\\CODE_DEX\\AI\\random-forest\\dataset.csv")
+df = pd.read_csv("\random-forest\dataset.csv")
 
 print("✅ Data Loaded Successfully!")
 print("📏 Dataset Shape:", df.shape)
@@ -71,3 +71,4 @@ plt.show()
 sample = [X.iloc[0].values]  # using first row as test input
 sample_pred = rf_model.predict(sample)
 print("\n🔮 Predicted Output for Sample Row:", sample_pred[0])
+
